@@ -1,3 +1,3 @@
-def pram(lr=0.01):
-    print(lr)
+def parm(ir=0.001):
+    print(ir)
 print("hello")
